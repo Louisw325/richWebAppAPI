@@ -75,7 +75,7 @@ function WaterQualityData({ stationId, stationName }) {
           </select>
         </label>
         <button onClick={fetchMeasurements} className="refresh-btn">
-          🔄 Refresh Data
+          Refresh Data
         </button>
       </div>
 

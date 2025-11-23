@@ -14,7 +14,7 @@ function App() {
     <div className="App">
       <header className="app-header">
         <div className="header-content">
-          <h1>🐟 DEFRA Fish Population Monitor</h1>
+          <h1>DEFRA Fish Population Monitor</h1>
           <p className="subtitle">Environment Agency Data for National Parks</p>
           <div className="classification-banner">UNCLASSIFIED - Public Environmental Data</div>
         </div>
@@ -30,15 +30,15 @@ function App() {
           </p>
           <div className="info-cards">
             <div className="info-card">
-              <h3>📊 Water Quality</h3>
+              <h3>Water Quality</h3>
               <p>Monitor real-time water quality measurements from Environment Agency stations</p>
             </div>
             <div className="info-card">
-              <h3>🎣 Fish Species</h3>
+              <h3>Fish Species</h3>
               <p>View fish species data and population information for national park waters</p>
             </div>
             <div className="info-card">
-              <h3>🗺️ Locations</h3>
+              <h3>Locations</h3>
               <p>Select different monitoring stations across Dartmoor and Bodmin Moor</p>
             </div>
           </div>

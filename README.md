@@ -4,12 +4,12 @@ A React-based web application for monitoring fish populations and water quality 
 
 ## Features
 
-- 🌊 **Real-time Water Quality Data** - Live data from Environment Agency monitoring stations
-- 🐟 **Fish Species Information** - Educational data on native and migratory fish species
-- 🗺️ **Multiple Locations** - Monitor different stations across Dartmoor and Bodmin Moor
-- 📊 **Interactive API Calls** - Search stations, filter time ranges, refresh data
-- 📱 **Fully Responsive** - Works on desktop, tablet, and mobile devices
-- ✅ **Unclassified** - Uses only public environmental data
+-**Real-time Water Quality Data** - Live data from Environment Agency monitoring stations
+-**Fish Species Information** - Educational data on native and migratory fish species
+-**Multiple Locations** - Monitor different stations across Dartmoor and Bodmin Moor
+-**Interactive API Calls** - Search stations, filter time ranges, refresh data
+-**Fully Responsive** - Works on desktop, tablet, and mobile devices
+-**Unclassified** - Uses only public environmental data
 
 ## Government API
 

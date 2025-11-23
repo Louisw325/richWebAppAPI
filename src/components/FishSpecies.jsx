@@ -11,8 +11,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Common',
         habitat: 'Fast-flowing streams and rivers',
         description: 'Native species found throughout Dartmoor rivers',
-        conservation: 'Least Concern',
-        imageIcon: '🐟'
+        conservation: 'Least Concern'
       },
       {
         name: 'Atlantic Salmon',
@@ -20,8 +19,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Present',
         habitat: 'Rivers with good water quality',
         description: 'Migratory species found in River Dart and River Tavy',
-        conservation: 'Vulnerable',
-        imageIcon: '🐠'
+        conservation: 'Vulnerable'
       },
       {
         name: 'European Eel',
@@ -29,8 +27,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Declining',
         habitat: 'Rivers and streams',
         description: 'Migratory species, declining population',
-        conservation: 'Critically Endangered',
-        imageIcon: '🦎'
+        conservation: 'Critically Endangered'
       },
       {
         name: 'Bullhead',
@@ -38,8 +35,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Common',
         habitat: 'Rocky streams',
         description: 'Small bottom-dwelling fish',
-        conservation: 'Least Concern',
-        imageIcon: '🐡'
+        conservation: 'Least Concern'
       },
       {
         name: 'Stone Loach',
@@ -47,8 +43,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Common',
         habitat: 'Clean, well-oxygenated streams',
         description: 'Indicator of good water quality',
-        conservation: 'Least Concern',
-        imageIcon: '🐟'
+        conservation: 'Least Concern'
       }
     ],
     bodmin: [
@@ -58,8 +53,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Common',
         habitat: 'Rivers and streams',
         description: 'Prevalent in River Fowey and tributaries',
-        conservation: 'Least Concern',
-        imageIcon: '🐟'
+        conservation: 'Least Concern'
       },
       {
         name: 'Sea Trout',
@@ -67,8 +61,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Present',
         habitat: 'Rivers with sea access',
         description: 'Migratory form of brown trout',
-        conservation: 'Least Concern',
-        imageIcon: '🐠'
+        conservation: 'Least Concern'
       },
       {
         name: 'Atlantic Salmon',
@@ -76,8 +69,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Rare',
         habitat: 'River Camel and Fowey',
         description: 'Small populations remain',
-        conservation: 'Vulnerable',
-        imageIcon: '🐠'
+        conservation: 'Vulnerable'
       },
       {
         name: 'Minnow',
@@ -85,8 +77,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Common',
         habitat: 'Shallow streams',
         description: 'Small schooling fish',
-        conservation: 'Least Concern',
-        imageIcon: '🐟'
+        conservation: 'Least Concern'
       },
       {
         name: 'Three-spined Stickleback',
@@ -94,8 +85,7 @@ function FishSpecies({ selectedPark }) {
         status: 'Common',
         habitat: 'Various water bodies',
         description: 'Adaptable small fish',
-        conservation: 'Least Concern',
-        imageIcon: '🐡'
+        conservation: 'Least Concern'
       }
     ]
   }
@@ -138,7 +128,6 @@ function FishSpecies({ selectedPark }) {
             className={`species-card ${selectedSpecies === fish ? 'expanded' : ''}`}
             onClick={() => setSelectedSpecies(selectedSpecies === fish ? null : fish)}
           >
-            <div className="species-icon">{fish.imageIcon}</div>
             <h3>{fish.name}</h3>
             <p className="scientific-name">{fish.scientificName}</p>
             <div className="status-badges">

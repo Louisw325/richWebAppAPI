@@ -69,7 +69,7 @@ function StationSearch({ selectedPark, onStationSelect }) {
           className="search-input"
         />
         <button onClick={fetchStations} className="refresh-btn">
-          🔄 Refresh Stations
+          Refresh Stations
         </button>
       </div>
 
