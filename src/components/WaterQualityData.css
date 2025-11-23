@@ -1,0 +1,185 @@
+.water-quality {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.water-quality h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.controls select {
+  padding: 0.5rem;
+  border: 2px solid var(--border-color);
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.measurements-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.latest-reading {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.latest-reading h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.reading-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  border-left: 4px solid var(--success-color);
+}
+
+.reading-card.highlight {
+  box-shadow: 0 3px 10px rgba(76, 175, 80, 0.3);
+}
+
+.reading-card .value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.reading-card .parameter {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.reading-card .timestamp {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.readings-table {
+  overflow-x: auto;
+}
+
+.readings-table h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.readings-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.readings-table th {
+  background: var(--primary-color);
+  color: white;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.readings-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-dark);
+}
+
+.readings-table tr:hover {
+  background-color: var(--bg-light);
+}
+
+.value-cell {
+  font-weight: 600;
+  color: var(--accent-color);
+}
+
+.statistics {
+  background: var(--bg-light);
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.statistics h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-top: 3px solid var(--accent-color);
+}
+
+.stat-label {
+  display: block;
+  color: var(--text-light);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .water-quality {
+    padding: 1.5rem;
+  }
+
+  .readings-table {
+    font-size: 0.9rem;
+  }
+
+  .reading-card .value {
+    font-size: 2rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
